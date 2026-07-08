@@ -145,19 +145,23 @@ EMBED_MODEL=mxbai-embed-large      # 1024 dimensions, ~669MB
 
 Future: add an OpenAI-compatible provider by implementing the `ModelProvider` ABC and setting `CHAT_PROVIDER=openai`.
 
-## Tech Stack
+## Tech stack
 
-| Layer | Technology | Why |
-|-------|-----------|-----|
-| Language | Python 3.11+ | Native RAG/ML ecosystem |
-| LLM Runtime | Ollama | One-command install, local, free |
-| HTTP | httpx | Modern async HTTP client |
-| Validation | Pydantic | Runtime type checking |
-| CLI | Rich | Beautiful terminal output |
-| Server | FastAPI | Async, auto OpenAPI docs, built-in SSE |
-| Frontend | React + Vite | Interactive RAG testing UI |
-| Tests | pytest | Fixtures, async, parametrize |
-| Lint | Ruff | Fast Python linter + formatter |
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python_3.11-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite_6-646CFF?style=flat-square&logo=vite&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black)
+
+</div>
+
+Async HTTP via httpx. Beautiful terminal UI with Rich. ASGI server powered by Uvicorn.
 
 ## Development
 
